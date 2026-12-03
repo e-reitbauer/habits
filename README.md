@@ -38,6 +38,7 @@ habits needs Python 3 on your PATH and uses only its standard library.
 | `patterns` | structuring code: architecture, layering and when a design pattern earns its place |
 | `research` | before large, ambiguous or hard-to-reverse work: research facts, brainstorm options, ask only what matters |
 | `context` | checking a long session for context rot and recovering from it |
+| `escalate` | work keeps failing, steps get skipped or there's a batch: picks between a single pass, a loop, an enforced step and a graph of agents |
 | `units` | listing or loading units by hand |
 | `new-unit` | writing a new unit or improving one: triggers, content, validation |
 

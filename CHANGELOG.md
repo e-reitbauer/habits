@@ -24,6 +24,7 @@ All notable changes to habits. The format follows [Keep a Changelog](https://kee
 
 ### Added
 
+- `escalate` skill: when to move from a single pass to a loop, an enforced step or a graph of agents, when to ask first, and when to move back down.
 - `habits statusline`: how many units the current session has loaded, for a Claude Code status line script.
 - `javascript` unit: modules, style, async, pitfalls and verify commands for `.js`, `.mjs`, `.cjs` and `.jsx` files.
 - `ui` references for native apps (`native.md`: Compose and SwiftUI rules, theming, screenshot and accessibility testing), product UI (`product.md`: identity at the edges, convention in the middle) and objects without photos (`objects.md`: a ladder from real photos to rendered 3D stills and crafted SVG, with a craft bar); `direction.py` deals structural direction constraints; `page-checks.js` reports neighbouring sections with the same layout, sections with content on one side and nothing on the other (`deadSides`), the page's scale contrast, wide images that stop short of the edges (`nearBleed`), decorations that cover a control or reach out of their section (`controlsCovered`, `decorationEscapes`), and text that overlaps other text or a photo (`contentOverlaps`). Each section in a plan is framed by numbers (grid spans, the lead and its size, empty space and its job, height), so the composition holds even when the page can't be rendered.
