@@ -4,6 +4,8 @@ All notable changes to habits. The format follows [Keep a Changelog](https://kee
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-04
+
 ### Changed
 
 - `ui` works like a designer: it learns the design system, researches the subject (through `research`), plans the brief, flows, states, component map and layout, gets approval (as an OpenSpec change where there is one), builds only from existing tokens and components, and asks whether to validate automatically, manually or both. References cover the process, UX rules, the generated-look anti-patterns, motion and micro-interactions, creativity (a concept picked from five, signature moves), color (OKLCH scales, tinted neutrals, harmony, proportion, dark mode, gradients), composition and alignment, typography, icons, decoration, imagery, and depth (shadows, blur, readable bars and text over images). What the user explicitly asks for wins over the skill's guidance.
@@ -69,5 +71,6 @@ All notable changes to habits. The format follows [Keep a Changelog](https://kee
 
 - First release: daily skills (`commit`, `pr`, `ship`, `ui`, `hygiene`, `secrets`, `dependencies`, `errors`, `units`), units for Kotlin, Gradle, Maven, Android, unit testing, Playwright and OpenSpec, triggered by files, markers, commands or by hand, and the `habits` CLI.
 
+[0.3.0]: https://github.com/e-reitbauer/habits/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/e-reitbauer/habits/compare/c566b7b...v0.2.0
 [0.1.0]: https://github.com/e-reitbauer/habits/commit/c566b7b
